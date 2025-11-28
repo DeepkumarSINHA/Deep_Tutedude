@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Form Result</title>
+  <style>
+    body {
+      background-color: lightblue;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      margin-top: 100px;
+    }
+    .message-box {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 350px;
+      margin: 20px auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+    a {
+      text-decoration: none;
+      color: white;
+      background-color: darkblue;
+      padding: 10px 15px;
+      border-radius: 5px;
+    }
+    a:hover {
+      background-color: navy;
+    }
+  </style>
+</head>
+<body>
+  <h1>Form Submission Result</h1>
+  <div class="message-box">
+    <h3>{{ message }}</h3>
+    {% if name and age %}
+      <p><strong>Name:</strong> {{ name }}</p>
+      <p><strong>Age:</strong> {{ age }}</p>
+    {% endif %}
+  </div>
+  <a href="/">⬅ Back to Home</a>
+</body>
+</html>

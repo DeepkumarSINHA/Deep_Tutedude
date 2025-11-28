@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DevOps Learning</title>
+  <style>
+    body {
+      background-color: lightblue;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      margin-top: 100px;
+    }
+    form {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 320px;
+      margin: 20px auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+    input {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid gray;
+    }
+    button {
+      background-color: darkblue;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      width: 100px;
+    }
+    button:hover {
+      background-color: navy;
+    }
+  </style>
+</head>
+<body>
+  <h1>I am learning DevOps</h1>
+  <h2>Today is {{ day_of_week }}</h2>
+  <h2>Current Time: {{ current_time }}</h2>
+
+  <form action="/submit" method="post">
+    <h3>Enter your details:</h3>
+    <input type="text" name="name" placeholder="Enter your name" required><br>
+    <input type="number" name="age" placeholder="Enter your age" required><br>
+    <input type="email" name="email" placeholder="Enter your email" required><br>
+    <input type="password" name="password" placeholder="Enter your password" required><br>
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
